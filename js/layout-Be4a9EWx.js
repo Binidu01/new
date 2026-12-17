@@ -1,0 +1,1 @@
+import{i as e,n as t,r as n}from"./index-DmH59aGJ.js";var r=e(n(),1),i=t();function a({children:e,modal:t}){return(0,i.jsxs)(r.Fragment,{children:[e,t]})}export{a as default};
